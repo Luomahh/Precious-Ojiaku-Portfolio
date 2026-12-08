@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Precious Oluoma Ojiaku | Software Engineer</title>
+  <meta name="description" content="Software Engineer building cross-platform apps and backend integrations with Flutter, Dart, Supabase, Firebase and PostgreSQL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Home"><span class="logo-mark">PO</span><span class="logo-text">Precious Ojiaku</span></a>
+    <nav id="menu" class="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn small ghost cv-btn" href="assets/Precious_Ojiaku_CV.pdf" download>Download CV</a>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle light and dark mode">☀️</button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="status in" style="--d:.05s"><i></i> Open to new opportunities</span>
+          <h1 class="in" style="--d:.15s">Precious<br /><span class="grad">Oluoma Ojiaku</span></h1>
+          <h2 class="in" style="--d:.25s">Software Engineer <span class="sep">/</span> <span id="typed" class="typed"></span><span class="cursor">|</span></h2>
+          <p class="lead in" style="--d:.35s">
+            I design, build and ship reliable cross-platform applications, from interface to
+            database. My engineering background shapes how I solve problems: structured,
+            practical and focused on what works in production.
+          </p>
+          <div class="hero-btns in" style="--d:.45s">
+            <a href="#projects" class="btn primary">View projects <span class="arrow">→</span></a>
+            <a href="assets/Precious_Ojiaku_CV.pdf" class="btn ghost" download>Download CV</a>
+          </div>
+          <div class="socials in" style="--d:.55s">
+            <a href="https://github.com/Luomahh" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/preciousojiaku" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:precious.oluoma.ojiaku@gmail.com" class="email-link">Email</a>
+          </div>
+        </div>
+
+        <!-- Professional portrait -->
+        <div class="portrait in" style="--d:.3s">
+          <div class="portrait-ring" id="portrait">
+            <div class="portrait-frame">
+              <span class="initials">PO</span>
+              <img data-img="images/image11" alt="Portrait of Precious Oluoma Ojiaku" />
+              <div class="glass-tag">
+                <strong>Precious Ojiaku</strong>
+                <span>Software Engineer · Mobile · Backend · AI</span>
+              </div>
+            </div>
+          </div>
+          <ul class="stack-row">
+            <li>Flutter</li><li>Supabase</li><li>PostgreSQL</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats in" style="--d:.7s">
+          <div><strong><span data-count="2">0</span>+</strong><span>Years building apps</span></div>
+          <div><strong><span data-count="6">0</span>+</strong><span>Roles &amp; projects</span></div>
+          <div><strong>3</strong><span>Platforms: iOS, Android, Web</span></div>
+          <div><strong>5.0★</strong><span>Store rating on a shipped app</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Flutter</span><span>Dart</span><span>Supabase</span><span>Firebase</span><span>PostgreSQL</span><span>Riverpod</span><span>REST APIs</span><span>Python</span><span>SQL</span><span>GitHub Actions</span><span>Gemini API</span>
+        <span>Flutter</span><span>Dart</span><span>Supabase</span><span>Firebase</span><span>PostgreSQL</span><span>Riverpod</span><span>REST APIs</span><span>Python</span><span>SQL</span><span>GitHub Actions</span><span>Gemini API</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="kicker reveal">About</p>
+        <h3 class="section-title reveal">Engineer first. Builder always.</h3>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>
+              I'm a Software Engineer with a Mechanical Engineering background and hands-on
+              experience designing, developing, testing and shipping software. I work across the
+              full development lifecycle: turning product requirements into features, debugging,
+              improving performance and supporting deployment.
+            </p>
+            <p>
+              My core stack is <strong>Flutter and Dart</strong>, with backend integration through
+              <strong>Supabase, Firebase and REST APIs</strong>, relational design in
+              <strong>PostgreSQL</strong>, and programming in Python and SQL. I enjoy building
+              practical solutions, alone or in a team, and learning new technologies quickly.
+            </p>
+          </div>
+          <ul class="highlights">
+            <li class="reveal"><span class="ico">◆</span><div><strong>Cross-platform delivery</strong><p>One codebase shipped to iOS, Android and Web.</p></div></li>
+            <li class="reveal" style="--d:.1s"><span class="ico">◆</span><div><strong>Secure backends</strong><p>Schema design, Row Level Security and authentication.</p></div></li>
+            <li class="reveal" style="--d:.2s"><span class="ico">◆</span><div><strong>Team player</strong><p>Agile sprints, code reviews and mentoring other developers.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <p class="kicker reveal">Skills</p>
+        <h3 class="section-title reveal">Technical toolkit</h3>
+        <div class="cards">
+          <article class="card tilt reveal">
+            <h4>Programming</h4>
+            <ul class="tags"><li>Dart</li><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul>
+          </article>
+          <article class="card tilt reveal" style="--d:.08s">
+            <h4>Application development</h4>
+            <ul class="tags"><li>Flutter</li><li>iOS / Android / Web</li><li>Responsive UI</li><li>Riverpod</li><li>UI implementation</li></ul>
+          </article>
+          <article class="card tilt reveal" style="--d:.16s">
+            <h4>Backend &amp; data</h4>
+            <ul class="tags"><li>Supabase</li><li>PostgreSQL</li><li>Schema design</li><li>Row Level Security</li><li>Supabase Auth</li><li>Firebase Cloud Messaging</li><li>REST APIs</li><li>Gemini API</li><li>In-app payments</li></ul>
+          </article>
+          <article class="card tilt reveal" style="--d:.24s">
+            <h4>Engineering practices</h4>
+            <ul class="tags"><li>Git &amp; GitHub</li><li>GitHub Actions (CI/CD)</li><li>Testing &amp; debugging</li><li>Code reviews</li><li>Agile / Scrum</li><li>App Store Connect</li><li>Google Play Console</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="kicker reveal">Experience</p>
+        <h3 class="section-title reveal">Where I've worked</h3>
+        <div class="timeline">
+
+          <article class="job reveal">
+            <span class="date">Jan 2026 – Present</span>
+            <h4>Software Developer (Personal Project) <em>AjoPay</em></h4>
+            <p class="meta">Remote · Flutter, Supabase, PostgreSQL, Riverpod</p>
+            <ul>
+              <li>Architecting a cross-platform fintech app that digitises Nigerian rotating savings circles (Ajo/Esusu) for iOS, Android and Web.</li>
+              <li>Designed a relational PostgreSQL schema and Row Level Security policies covering users, groups, contribution cycles and payment records.</li>
+              <li>Implemented a layered presentation, domain and data architecture with Riverpod and the repository pattern.</li>
+              <li>Built authentication with Supabase Auth and a database trigger for automatic profile creation on registration.</li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <span class="date">May 2025 – Mar 2026</span>
+            <h4>Mobile Engineer (Lead Flutter Developer) <em>Phygital Nigeria Ltd</em></h4>
+            <p class="meta">Remote</p>
+            <ul>
+              <li>Owned end-to-end development of a live game-prediction application: UI, features, testing, debugging and deployment.</li>
+              <li>Developed a real-time commenting feature and integrated Firebase Cloud Messaging for match-event and wager-result notifications.</li>
+              <li>Improved state handling and performance for responsive real-time updates across iOS and Android.</li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <span class="date">Oct 2025 – Jan 2026</span>
+            <h4>Mobile App Developer Intern <em>Programmiffy</em></h4>
+            <p class="meta">Remote</p>
+            <ul>
+              <li>Implemented interface features and resolved bugs across active Flutter projects within Agile sprints.</li>
+              <li>Investigated and fixed logic-layer defects, improving application stability.</li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <span class="date">Jul 2024 – Apr 2025</span>
+            <h4>Mobile App Developer <em>Think Tech</em></h4>
+            <p class="meta">Remote · Lagos, Nigeria</p>
+            <ul>
+              <li>Led a major update of a project cost-management app: new features, stronger backend security and refined user flows.</li>
+              <li>Expanded a multi-version Bible app with API integration, hymn and sermon libraries, and in-app payments for e-books and devotionals.</li>
+              <li>Refactored and optimised code across both products; the Bible app maintains a 5.0 rating on the App Store and Google Play.</li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <span class="date">Jun 2024 – Jan 2025</span>
+            <h4>App Developer &amp; Developer Relations <em>App Builders Collective</em></h4>
+            <p class="meta">Remote · Lagos, Nigeria</p>
+            <ul>
+              <li>Built AI Resume Insight for the Google AI Hackathon, using the Gemini API for cover-letter drafts and personalised CV feedback.</li>
+              <li>Supported community projects through code reviews, debugging sessions and technical guidance.</li>
+              <li>Mentored members in Flutter and Dart.</li>
+            </ul>
+          </article>
+
+          <article class="job reveal">
+            <span class="date">Feb 2024 – Jun 2024</span>
+            <h4>Mobile App Developer Intern <em>Tektative</em></h4>
+            <p class="meta">Remote · Canada</p>
+            <ul>
+              <li>Created user-flow diagrams ahead of implementation and built UI components with the design team.</li>
+              <li>Tested and debugged to improve release readiness.</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <p class="kicker reveal">Projects</p>
+        <h3 class="section-title reveal">Selected work</h3>
+        <p class="section-sub reveal">Personal projects are shown in full. Employer and client work is described at a high level only, as it is covered by non-disclosure agreements.</p>
+
+        <div class="filters reveal">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="personal">Personal</button>
+          <button class="filter" data-filter="client">Client work</button>
+          <button class="filter" data-filter="ai">AI</button>
+        </div>
+
+        <div class="cards projects" id="projectGrid">
+
+          <!-- PERSONAL PROJECTS (screenshots shown) -->
+          <article class="card project tilt reveal" data-cat="personal">
+            <div class="media"><div class="media-ph"><b>AjoPay</b></div><img data-img="images/image14" alt="AjoPay app screenshot" /></div>
+            <div class="body">
+              <span class="badge">Personal project</span>
+              <h4>AjoPay</h4>
+              <p>A fintech app that digitises Nigerian rotating savings circles, with secure authentication, role-based data access and contribution tracking.</p>
+              <ul class="tags"><li>Flutter</li><li>Supabase</li><li>PostgreSQL</li><li>Riverpod</li></ul>
+            </div>
+          </article>
+
+          <!-- AI RESUME INSIGHT (portrait demo video) -->
+          <!-- Files needed: images/bespoke1.png (portrait screenshot), videos/bespoke12.mp4 (+ optional bespoke12.webm) -->
+          <article class="card project tilt reveal" data-cat="personal ai" style="--d:.08s">
+            <div class="media portrait-media">
+              <div class="media-ph"><b>AI Resume Insight</b></div>
+              <img class="pm-bg" data-img="images/bespoke1" alt="" aria-hidden="true" />
+              <video muted loop playsinline preload="none" aria-label="Demo video of the Bespoke AI Resume Insight app">
+                <source src="videos/bespoke12.webm" type="video/webm" />
+                <source src="videos/bespoke12.mp4" type="video/mp4" />
+              </video>
+              <img class="pm-poster" data-img="images/bespoke1" alt="Bespoke AI Resume Insight app screen" />
+              <span class="demo-badge">▶ Demo video</span>
+              <button class="play-btn" type="button" aria-label="Play demo video"></button>
+            </div>
+            <div class="body">
+              <span class="badge">Hackathon project</span>
+              <h4>AI Resume Insight</h4>
+              <p>Built for the Google AI Hackathon. Generates cover-letter drafts and personalised CV feedback with the Gemini API behind an authenticated interface.</p>
+              <ul class="tags"><li>Gemini API</li><li>Authentication</li><li>Flutter</li></ul>
+            </div>
+          </article>
+
+          <article class="card project tilt reveal" data-cat="personal" style="--d:.16s">
+            <div class="media"><div class="media-ph"><b>Campus Mate</b></div><img data-img="images/image13" alt="Campus Mate app screenshot" /></div>
+            <div class="body">
+              <span class="badge">Personal project</span>
+              <h4>Campus Mate</h4>
+              <p>A mobile app designed to make student life on campus easier, built end to end from idea to working product.</p>
+              <ul class="tags"><li>Flutter</li><li>Mobile</li></ul>
+            </div>
+          </article>
+
+          <article class="card project tilt reveal" data-cat="personal" style="--d:.24s">
+            <div class="media"><div class="media-ph"><b>EcoPaddy</b></div><img data-img="images/image15" alt="EcoPaddy app screenshot" /></div>
+            <div class="body">
+              <span class="badge">Personal project · 2025</span>
+              <h4>EcoPaddy</h4>
+              <p>A climate-action app that helps tackle climate change through advocacy, eco-challenges and games, turning everyday sustainable habits into something engaging.</p>
+              <ul class="tags"><li>Climate tech</li><li>Gamification</li><li>Advocacy</li><li>Mobile</li></ul>
+            </div>
+          </article>
+
+          <!-- CLIENT / EMPLOYER WORK (NO screenshots, NDA) -->
+          <article class="card project nda tilt reveal" data-cat="client">
+            <div class="media"><div class="media-ph lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-7-2a2 2 0 0 1 4 0v2h-4Z"/></svg><b>Under NDA</b></div></div>
+            <div class="body">
+              <span class="badge muted">Client work · Phygital Nigeria Ltd</span>
+              <h4>Live game-prediction app</h4>
+              <p>Lead Flutter developer. Real-time commenting, push notifications for match events and wager results, and performance-tuned state handling on iOS and Android.</p>
+              <ul class="tags"><li>Flutter</li><li>Firebase FCM</li><li>Real-time</li></ul>
+            </div>
+          </article>
+
+          <article class="card project nda tilt reveal" data-cat="client" style="--d:.08s">
+            <div class="media"><div class="media-ph lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-7-2a2 2 0 0 1 4 0v2h-4Z"/></svg><b>Under NDA</b></div></div>
+            <div class="body">
+              <span class="badge muted">Client work · Think Tech</span>
+              <h4>Multi-version Bible app</h4>
+              <p>Expanded the app with API integration, hymn and sermon libraries and in-app payments. Maintains a 5.0 rating on the App Store and Google Play.</p>
+              <ul class="tags"><li>Flutter</li><li>REST API</li><li>Payments</li></ul>
+            </div>
+          </article>
+
+          <article class="card project nda tilt reveal" data-cat="client" style="--d:.16s">
+            <div class="media"><div class="media-ph lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-7-2a2 2 0 0 1 4 0v2h-4Z"/></svg><b>Under NDA</b></div></div>
+            <div class="body">
+              <span class="badge muted">Client work · Think Tech</span>
+              <h4>Project cost-management app</h4>
+              <p>Led a major version update: new features, strengthened backend security and refined user flows based on user feedback.</p>
+              <ul class="tags"><li>Flutter</li><li>Backend security</li><li>UX</li></ul>
+            </div>
+          </article>
+
+        </div>
+         </div>
+       </section>
+
+    <!-- ============ RECOGNITION ============ -->
+    <section id="recognition" class="section">
+      <div class="container">
+        <p class="kicker reveal">Recognition</p>
+        <h3 class="section-title reveal">Education, certifications &amp; awards</h3>
+        <div class="cards">
+          <article class="card tilt reveal">
+            <h4>Education</h4>
+            <p><strong>B.Tech, Mechanical Engineering</strong><br />Ladoke Akintola University of Technology (LAUTECH), Ogbomoso, Nigeria<br />CGPA 4.12 / 5.00</p>
+          </article>
+          <article class="card tilt reveal" style="--d:.08s">
+            <h4>Certifications</h4>
+            <ul class="plain">
+              <li>Meta: Android App Development, Kotlin</li>
+              <li>Tech4Dev: Women Techsters Fellowship, Mobile App Development</li>
+              <li>Jobberman: Soft Skills Training</li>
+            </ul>
+          </article>
+          <article class="card tilt reveal" style="--d:.16s">
+            <h4>Awards &amp; achievements</h4>
+            <ul class="plain">
+              <li>🏆 Winner, African Women Leadership Fellowship (AWLF) Grant, Nov 2025</li>
+              <li>🏆 Winner, 234 AI Campus Hackathon</li>
+              <li>🎓 Millennium Campus Fellow, Apr 2025</li>
+              <li>🥈 2nd Place, ITMO FABLAB Energy Challenge, UNILAG</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section alt">
+      <div class="container narrow">
+        <p class="kicker center reveal">Contact</p>
+        <h3 class="section-title reveal">Let's build something together</h3>
+        <p class="section-sub reveal">Open to software engineering roles, remote or Nigeria-based.</p>
+        <form id="contactForm" class="form reveal" novalidate>
+          <div class="row">
+            <label>Name<input type="text" id="name" autocomplete="name" required /></label>
+            <label>Email<input type="email" id="email" autocomplete="email" required /></label>
+          </div>
+          <label>Message<textarea id="message" rows="5" required></textarea></label>
+          <input type="text" id="website" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p id="formMsg" class="form-msg" role="status"></p>
+          <button type="submit" class="btn primary">Send message <span class="arrow">→</span></button>
+        </form>
+        <div class="links reveal">
+          <a href="mailto:precious.oluoma.ojiaku@gmail.com" class="email-link">precious.oluoma.ojiaku@gmail.com</a>
+          <a href="https://linkedin.com/in/preciousojiaku" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Luomahh" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Precious Oluoma Ojiaku · Software Engineer</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
